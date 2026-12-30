@@ -8,6 +8,15 @@
     <img width="950px"src="https://kolibri-storage-github.s3.amazonaws.com/covers/profile/cover.gif">
 </div>
 
+<h2 align="center">Alan Mena Basto</h2>
+
+<p align="center">CTO · Digital product designer · Software and AI developer · Mexico City</p>
+
+<p align="center">
+  <a href="https://www.alan.work">Alan.work — Professional profile and portfolio</a> ·
+  <a href="https://www.kolibri.mx">Kolibri.mx — Digital solutions for businesses</a>
+</p>
+
 <!-- Networking Section -->
 
 <h4 align="center">
@@ -21,10 +30,10 @@
     <a href="https://platzi.com/p/Kolibri/" target="_blank">
         <img src="https://kolibri-storage-github.s3.amazonaws.com/icons/social/platzi.svg" alt="Platzi">
     </a>
-    <a href="https://codepen.io/Kolibri" target="_blank">
+    <a href="https://www.linkedin.com/in/kolibri/" target="_blank">
         <img src="https://kolibri-storage-github.s3.amazonaws.com/icons/social/linkedin.svg" alt="LinkedIn">
     </a>
-    <a href="https://twitter.com/The_Kolibri" target="_blank">
+    <a href="https://codepen.io/Kolibri" target="_blank">
         <img src="https://kolibri-storage-github.s3.amazonaws.com/icons/social/codepen.svg" alt="Codepen">
     </a>
     <a href="https://www.behance.net/Kolibri" target="_blank">
@@ -33,10 +42,12 @@
     <a href="https://dribbble.com/Kolibri" target="_blank">
         <img src="https://kolibri-storage-github.s3.amazonaws.com/icons/social/dribbble.svg" alt="Dribbble">
     </a>
-    <a href="https://www.instagram.com/the_kolibri/" target="_blank">
+    <a href="https://www.instagram.com/alan.mena.basto/" target="_blank">
         <img src="https://kolibri-storage-github.s3.amazonaws.com/icons/social/instagram.svg" alt="Instagram">
     </a>
 </p>
+
+<p align="center"><a href="https://medium.com/@the_kolibri">Medium</a> · <a href="https://platzi.com/p/Kolibri/">Platzi</a> · <a href="https://dribbble.com/kolibri">Dribbble</a></p>
 
 <!-- Stack Section -->
 
