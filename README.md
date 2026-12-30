@@ -17,6 +17,12 @@
   <a href="https://www.kolibri.mx">Kolibri.mx — Digital solutions for businesses</a>
 </p>
 
+## Selected public repositories
+
+- [AWS CLI Scripts](https://github.com/the-kolibri/awscli-scripts) — basic automation scripts for service deployment.
+- [Kolibri Template](https://github.com/the-kolibri/kolibri-template) — repository documentation, issue and pull request templates.
+- [Video CTA Button Themed](https://github.com/the-kolibri/video-cta-button-themed) — a themed front-end interaction prototype.
+
 <!-- Networking Section -->
 
 <h4 align="center">
@@ -39,15 +45,12 @@
     <a href="https://www.behance.net/Kolibri" target="_blank">
         <img src="https://kolibri-storage-github.s3.amazonaws.com/icons/social/behance.svg" alt="Behance">
     </a>
-    <a href="https://dribbble.com/Kolibri" target="_blank">
-        <img src="https://kolibri-storage-github.s3.amazonaws.com/icons/social/dribbble.svg" alt="Dribbble">
-    </a>
     <a href="https://www.instagram.com/alan.mena.basto/" target="_blank">
         <img src="https://kolibri-storage-github.s3.amazonaws.com/icons/social/instagram.svg" alt="Instagram">
     </a>
 </p>
 
-<p align="center"><a href="https://medium.com/@the_kolibri">Medium</a> · <a href="https://platzi.com/p/Kolibri/">Platzi</a> · <a href="https://dribbble.com/kolibri">Dribbble</a></p>
+<p align="center"><a href="https://medium.com/@the_kolibri">Medium</a> · <a href="https://platzi.com/p/Kolibri/">Platzi</a></p>
 
 <!-- Stack Section -->
 
