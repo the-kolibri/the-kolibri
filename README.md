@@ -13,9 +13,15 @@
 <p align="center">CTO · Digital product designer · Software and AI developer · Mexico City</p>
 
 <p align="center">
-  <a href="https://www.alan.work">Alan.work — Professional profile and portfolio</a> ·
-  <a href="https://www.kolibri.mx">Kolibri.mx — Digital solutions for businesses</a>
+  <a href="https://www.alan.work/es">Alan.work · Perfil y proyectos</a> ·
+  <a href="https://www.kolibri.mx/es">Kolibri.mx · Soluciones digitales</a>
 </p>
+
+## Desarrollo y automatización en México
+
+Soy Alan Mena Basto. Desde Ciudad de México trabajo con negocios a través de [Kolibri](https://www.kolibri.mx/es/sobre-kolibri). Si tu equipo captura pedidos dos veces, podemos [automatizar el registro](https://www.kolibri.mx/es/servicios/automatizacion-procesos). Si necesita consultar inventario o gestionar citas desde su sitio, diseño [funciones web a medida](https://www.kolibri.mx/es/servicios/sitio-a-medida).
+
+[Mi trayectoria profesional](https://www.alan.work/es/trayectoria) · [Servicios de Kolibri](https://www.kolibri.mx/es/servicios) · [English portfolio](https://www.alan.work/en)
 
 ## Selected public repositories
 
