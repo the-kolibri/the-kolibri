@@ -17,9 +17,12 @@
   <a href="https://www.kolibri.mx/es">Kolibri.mx · Soluciones digitales</a>
 </p>
 
-## Desarrollo y automatización en México
+## Diseño, desarrollo e inteligencia artificial en México
 
-Soy Alan Mena Basto. Desde Ciudad de México trabajo con negocios a través de [Kolibri](https://www.kolibri.mx/es/sobre-kolibri). Si tu equipo captura pedidos dos veces, podemos [automatizar el registro](https://www.kolibri.mx/es/servicios/automatizacion-procesos). Si necesita consultar inventario o gestionar citas desde su sitio, diseño [funciones web a medida](https://www.kolibri.mx/es/servicios/sitio-a-medida).
+Soy Alan Mena Basto, diseñador de producto y desarrollador en Ciudad de México. [Kolibri México](https://www.kolibri.mx/es/sobre-kolibri) es mi práctica independiente. Trabajo con negocios que necesitan [desarrollo web a medida](https://www.kolibri.mx/es/servicios/sitio-a-medida) y [automatización de procesos](https://www.kolibri.mx/es/servicios/automatizacion-procesos).
+
+- **¿Se te pierden cotizaciones por WhatsApp?** [Compara una hoja de seguimiento, un CRM y un asistente de IA](https://github.com/the-kolibri/the-kolibri/blob/main/guias/seguimiento-whatsapp.md). Incluye una plantilla CSV con cinco solicitudes ficticias para probar el flujo.
+- **¿Qué aporta la IA a una reunión?** En [Kronika, mi proyecto en desarrollo para macOS](https://www.kolibri.mx/es/publicaciones/caso-kronika-ia-reuniones), separo la transcripción local de la generación opcional de una minuta con IA. El equipo revisa los acuerdos antes de compartirlos.
 
 [Mi trayectoria profesional](https://www.alan.work/es/trayectoria) · [Servicios de Kolibri](https://www.kolibri.mx/es/servicios) · [English portfolio](https://www.alan.work/en)
 
